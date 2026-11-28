@@ -1,0 +1,21 @@
+.contact_wrapper svg {
+  font-size: 1em;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.contact_wrapper .contact-button {
+  margin-top: 10px;
+  background-color: white;
+  color: #050f0b;
+}
+
+.contact_wrapper .contact-button:hover {
+  background-color: #5000ca;
+  color: white;
+}
+
+.light-mode .contact_wrapper .contact-button {
+  background-color: #5000ca;
+  color: white;
+}

@@ -1,0 +1,65 @@
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    padding: 5% 10%;
+    text-align: left;
+}
+
+.projects-container .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 30px;
+}
+
+.projects-container .projects-grid .project {
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    padding: 24px;
+
+    h2 {
+        margin-top: 0;
+        margin-bottom: 4px;
+    }
+
+    .project-context {
+        opacity: 0.7;
+        font-size: 0.9rem;
+        margin-top: 0;
+    }
+}
+
+.light-mode .projects-container .projects-grid .project {
+    border-color: rgba(0, 0, 0, 0.15);
+}
+
+.project-tags .MuiChip-root {
+    margin-right: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+.projects-more {
+    margin-top: 30px;
+}
+
+.projects-more a {
+    text-decoration: underline;
+}
+
+@media screen {
+    @media (max-width: 700px) {
+        .projects-container {
+            display: block;
+            padding-left: 5%;
+            padding-right: 5%;
+        }
+
+        .projects-container .projects-grid {
+            display: block;
+        }
+
+        .projects-container .projects-grid .project {
+            margin-bottom: 20px;
+        }
+    }
+}
