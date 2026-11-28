@@ -153,3 +153,9 @@ p, a, h1, h2, h3, h4, h5, label, button {
     }
   }
 }
+
+/* Section headings are h2 for correct document structure but keep the original h1 look. */
+.section-title {
+  font-size: 2em;
+  margin-block: 0.67em;
+}

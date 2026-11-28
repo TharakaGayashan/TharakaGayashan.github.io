@@ -13,7 +13,7 @@ function Timeline() {
   return (
     <div id="history">
       <div className="items-container">
-        <h1>Experience & Education</h1>
+        <h2 className="section-title">Experience & Education</h2>
         <VerticalTimeline>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"

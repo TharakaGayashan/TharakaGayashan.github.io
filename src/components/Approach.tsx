@@ -15,7 +15,7 @@ function Approach() {
     return (
     <div id="approach">
         <div className="skills-container">
-            <h1>How I Engineer</h1>
+            <h2 className="section-title">How I Engineer</h2>
             <div className="skills-grid">
                 {principles.map(([title, text]) => (
                     <div className="skill" key={title}>

@@ -1,7 +1,10 @@
 {
   "short_name": "Tharaka Gayashan",
-  "name": "Tharaka Gayashan \u2013 Senior Software Engineer",
-  "icons": [],
+  "name": "Tharaka Gayashan – Senior Software Engineer",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
   "start_url": ".",
   "display": "standalone",
   "theme_color": "#0d1116",

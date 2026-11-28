@@ -12,8 +12,8 @@ function Contact() {
     <div id="contact">
       <div className="items-container">
         <div className="contact_wrapper">
-          <h1>Contact Me</h1>
-          <p>I'm a software engineer passionate about building scalable, reliable applications and exploring new opportunities. I'm open to connecting with recruiters and teams worldwide. Feel free to reach out!</p>
+          <h2 className="section-title">Contact Me</h2>
+          <p>Based in Colombo, Sri Lanka, and open to relocation across Europe. Send me a short note about your team or role and I'll reply.</p>
           <p><EmailIcon/><a href={siteConfig.emailLink}>{siteConfig.email}</a></p>
           <p><PlaceIcon/>{siteConfig.location} (UTC+5:30)</p>
           <Button className="contact-button" variant="contained" endIcon={<SendIcon />} href={siteConfig.emailLink}>

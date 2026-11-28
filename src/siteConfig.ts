@@ -7,6 +7,5 @@ export const siteConfig = {
   email: 'tharakagayashan97@gmail.com',
   emailLink: 'mailto:tharakagayashan97@gmail.com?subject=Software%20engineering%20opportunity',
   github: 'https://github.com/TharakaGayashan',
-  // Add your LinkedIn profile URL here; the icon stays hidden while this is empty.
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/gayashantharaka',
 };

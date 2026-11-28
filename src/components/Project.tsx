@@ -38,7 +38,7 @@ const projects = [
 function Project() {
     return(
     <div className="projects-container" id="projects">
-        <h1>Projects</h1>
+        <h2 className="section-title">Projects</h2>
         <div className="projects-grid">
             {projects.map((project) => (
                 <div className="project" key={project.title}>

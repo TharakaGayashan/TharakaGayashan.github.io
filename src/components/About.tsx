@@ -13,7 +13,7 @@ const quickFacts = [
 function About() {
   return (
     <div className="about-container" id="about">
-      <h1>About</h1>
+      <h2 className="section-title">About</h2>
       <div className="about-text">
         <p>
           I'm a full-stack engineer who works on systems where money and trust meet: invoicing, payments and
@@ -26,8 +26,8 @@ function About() {
           more technical and delivery responsibility.
         </p>
         <p>
-          I'm now looking for a software engineer or developer role in Europe, where I can keep building reliable
-          products with a team that cares about code quality. I'm open to relocating.
+          I'm based in Colombo, Sri Lanka, and open to relocation across Europe. I enjoy building reliable
+          products with teams that care about code quality.
         </p>
       </div>
       <div className="about-facts">
