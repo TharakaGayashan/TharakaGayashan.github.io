@@ -17,7 +17,7 @@ function Main() {
           </div>
           <h1>{siteConfig.name}</h1>
           <p>{siteConfig.title}</p>
-          <p className="availability">Open to software engineering roles in Europe</p>
+          <p className="availability">Full-stack software engineer building reliable enterprise applications</p>
 
           <div className="mobile_social_icons">
             <SocialLinks/>
